@@ -1,0 +1,6 @@
+name = "lean-british-columbia-law"
+version = "0.1.0"
+defaultTargets = ["BcLaw"]
+
+[[lean_lib]]
+name = "BcLaw"

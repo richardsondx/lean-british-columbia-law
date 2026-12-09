@@ -1,0 +1,56 @@
+{
+ "layer": "extracted internal references (rule R3)",
+ "population": 59525,
+ "sample": 120,
+ "seed": 20261209,
+ "correct": 115,
+ "wrong": 5,
+ "precision": 0.9583,
+ "wrongItems": [
+  {
+   "n": 32,
+   "chapter": "136_2004",
+   "docId": "136_2004",
+   "site": "body:2",
+   "target": "56",
+   "context": "For the purpose of administering, subject to subsection (2), within the jurisdiction of each of the local governments referred to in column 1 of the table, the regulations referred to in column 2 of the table, the administration of the Safety Standards Act , except for sections 4, 5, 6, 8, 12 (1), 14 (1), 20, 21, 43 to 48, 51 to 62, 81, 83 to 90 and 91.1, the Safety Standards General Regulation, the Alternative Safety Approaches Regulat",
+   "note": "List of the Safety Standards Act's sections following 'the administration of the Safety Standards Act, except for sections ...', recorded as this regulation's."
+  },
+  {
+   "n": 72,
+   "chapter": "348_2012",
+   "docId": "348_2012",
+   "site": "body:1",
+   "target": "127",
+   "context": "actuarial valuation report filed in relation to the plan with the superintendent, or if a specified age is adopted under section 23 (5), the specified age; commencement date means the date that, in a section 127 agreement or a Part 6 order, is specified as the date on which the relationship between the member and the spouse began within the meaning of section 3 of the Act, or if another date is specified in ",
+   "note": "'a section 127 agreement', a term of art for an agreement under the enabling Act's section 127; this regulation has no section 127."
+  },
+  {
+   "n": 94,
+   "chapter": "96228",
+   "docId": "96228_01",
+   "site": "body:44",
+   "target": "51",
+   "context": "Subject to subsections (3), (6) and (7), the Utilities Commission Act , other than sections 5 (4) to (9), 22, 23 (1) (a) to (d) and (2), 25 to 38, 40, 41, 43 (1) (b) (ii), 44.1, 44.2, 45 to 57, 59 (2) and (3), 60 (1) (b) (ii) and (2) to (4), Part 3.1, 97, 98, 106 (1) (k), 107 to 109 and 114, Parts 4 and 5 and sections 125.1 and 125.2 of that Act, applies to and in respect of the corporation as if it were a public utility, and a referenc",
+   "note": "The Utilities Commission Act's sections listed after 'the Utilities Commission Act, other than sections ...', recorded as this Act's."
+  },
+  {
+   "n": 101,
+   "chapter": "146_2023",
+   "docId": "146_2023",
+   "site": "body:21",
+   "target": "5.1",
+   "context": "The regulator may not, by issuing or amending a specified instrument, authorize an energy resource activity in Area 1 or Area 2 unless the instrument is consistent with Section 5.1 of the LPP as Section 5.1 requires compliance with the Treaty 8 Planning and Mitigation Measures.",
+   "note": "'Section 5.1 of the LPP', a section of a named plan document, recorded as internal."
+  },
+  {
+   "n": 116,
+   "chapter": "344_98",
+   "docId": "344_98",
+   "site": "body:3.1",
+   "target": "2.13",
+   "context": "Subject to subsection (2), the following provisions of NI 62-104 do not apply to a bid made in compliance with Part 12 of NI 71-101: sections 1.6, 2.1, 2.2, 2.3, 2.6, 2.7, 2.9, 2.13 to 2.16, 2.23 to 2.34 and 3.2, subsections 2.10 (2), 2.10 (3), 2.10 (4), 2.11 (1), 2.11 (1.1), 2.11 (4), 2.11 (5), 2.12 (1.1), 2.12 (3), 2.12 (3.1), 2.12 (4), 2.12 (5), 2.12 (6) and 3.3 (1), section 2.4 and 2.5, unl",
+   "note": "Sections of NI 62-104 in a 'provisions of NI 62-104' list, recorded as this instrument's."
+  }
+ ]
+}

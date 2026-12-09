@@ -1,0 +1,43 @@
+⚠ [2/5] Replayed BcLaw.Basic
+warning: BcLaw/Basic.lean:132:7: `List.get?` has been deprecated: Use `a[i]?` instead.
+warning: BcLaw/Basic.lean:160:7: `List.get?` has been deprecated: Use `a[i]?` instead.
+warning: BcLaw/Basic.lean:170:7: `List.get?` has been deprecated: Use `a[i]?` instead.
+Build completed successfully (5 jobs).
+PASS Gen/acts-01.lean
+PASS Gen/acts-02.lean
+PASS Gen/acts-03.lean
+PASS Gen/acts-04.lean
+PASS Gen/acts-05.lean
+PASS Gen/acts-06.lean
+PASS Gen/acts-07.lean
+PASS Gen/acts-08.lean
+PASS Gen/acts-09.lean
+PASS Gen/acts-10.lean
+PASS Gen/acts-11.lean
+PASS Gen/acts-12.lean
+PASS Gen/acts-13.lean
+PASS Gen/acts-14.lean
+PASS Gen/acts-15.lean
+PASS Gen/acts-16.lean
+PASS Gen/acts-17.lean
+PASS Gen/acts-18.lean
+PASS Gen/acts-19.lean
+PASS Gen/acts-20.lean
+PASS Gen/regs-01.lean
+PASS Gen/regs-02.lean
+PASS Gen/regs-03.lean
+PASS Gen/regs-04.lean
+PASS Gen/regs-05.lean
+PASS Gen/regs-06.lean
+PASS Gen/regs-07.lean
+PASS Gen/regs-08.lean
+PASS Gen/regs-09.lean
+PASS Gen/regs-10.lean
+PASS Gen/regs-11.lean
+PASS Gen/regs-12.lean
+PASS Gen/regs-13.lean
+PASS Gen/regs-14.lean
+PASS Gen/regs-15.lean
+PASS Gen/regs-16.lean
+PASS Gen/regs-17.lean
+BUILD-ALL DONE

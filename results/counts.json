@@ -1,0 +1,32 @@
+{
+ "instruments": {
+  "acts": 890,
+  "regs": 2573,
+  "total": 3463
+ },
+ "sections": 56078,
+ "subdivisions": 368253,
+ "internalRefs": 59525,
+ "externalRefs": 23890,
+ "defRefs": 4139,
+ "tableRefs": {
+  "internal": 5361,
+  "external": 1542,
+  "defRefs": 37,
+  "total": 6940
+ },
+ "faults": {
+  "internal": 3060,
+  "external": 2258,
+  "defRefs": 3714,
+  "duplicates": 64,
+  "externalBreakdown": {
+   "url": 2254,
+   "tlc": 0,
+   "namedNotInIndex": 4
+  }
+ },
+ "stubs": 1332,
+ "anomalies": 597,
+ "shards": 37
+}

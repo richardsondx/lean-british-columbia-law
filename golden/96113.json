@@ -1,0 +1,3568 @@
+{
+ "case": "96113",
+ "expected": {
+  "defRefs": [
+   [
+    "body:3",
+    "arbitration board"
+   ],
+   [
+    "body:9",
+    "light work"
+   ],
+   [
+    "body:16.2",
+    "consumer price index"
+   ],
+   [
+    "body:19",
+    "administrator"
+   ],
+   [
+    "body:49.01",
+    "health practitioner"
+   ],
+   [
+    "body:52.1",
+    "family member"
+   ],
+   [
+    "body:52.11",
+    "family member"
+   ],
+   [
+    "body:52.12",
+    "eligible person"
+   ],
+   [
+    "body:52.12",
+    "specified health practitioner"
+   ],
+   [
+    "body:62",
+    "week of layoff"
+   ],
+   [
+    "body:76.1",
+    "party"
+   ]
+  ],
+  "defs": [
+   "assignment of wages",
+   "collective agreement",
+   "conditions of employment",
+   "construction",
+   "day",
+   "determination",
+   "director",
+   "domestic worker",
+   "employee",
+   "employer",
+   "employment agency",
+   "farm labour contractor",
+   "former act",
+   "gratuity",
+   "immediate family",
+   "insolvency act",
+   "labour relations board",
+   "online platform worker",
+   "overtime wages",
+   "pay period",
+   "payroll record",
+   "penalty",
+   "producer",
+   "regular wage",
+   "representative member",
+   "right of recall",
+   "settlement agreement",
+   "special clothing",
+   "spouse",
+   "statutory holiday",
+   "talent agency",
+   "temporary layoff",
+   "termination of employment",
+   "termination pay",
+   "time bank",
+   "trade union",
+   "tribunal",
+   "wages",
+   "week",
+   "work",
+   "hazardous industry",
+   "hazardous work",
+   "health practitioner",
+   "health-related leave",
+   "specified circumstances",
+   "specified health record",
+   "canadian forces",
+   "reservist",
+   "child",
+   "crime",
+   "child",
+   "domestic or sexual violence",
+   "eligible person",
+   "family member",
+   "intimate partner",
+   "director",
+   "officer",
+   "corporation"
+  ],
+  "externalRefs": [
+   [
+    "body:1",
+    "96150"
+   ],
+   [
+    "body:1",
+    "96244"
+   ],
+   [
+    "body:1",
+    "96388"
+   ],
+   [
+    "body:1",
+    "96385"
+   ],
+   [
+    "body:1",
+    "18045"
+   ],
+   [
+    "body:1",
+    "http://laws-lois.justice.gc.ca/eng/acts/B-3/"
+   ],
+   [
+    "body:1",
+    "http://laws-lois.justice.gc.ca/eng/acts/C-36/"
+   ],
+   [
+    "body:1",
+    "http://laws-lois.justice.gc.ca/eng/acts/W-11/"
+   ],
+   [
+    "body:1",
+    "96244"
+   ],
+   [
+    "body:1",
+    "96244"
+   ],
+   [
+    "body:3",
+    "96244"
+   ],
+   [
+    "body:3",
+    "96244"
+   ],
+   [
+    "body:16.2",
+    "http://laws-lois.justice.gc.ca/eng/acts/S-19/index.html"
+   ],
+   [
+    "body:19",
+    "99048"
+   ],
+   [
+    "body:19",
+    "99048"
+   ],
+   [
+    "body:22",
+    "96244"
+   ],
+   [
+    "body:22",
+    "http://laws-lois.justice.gc.ca/eng/acts/I-3.3/index.html"
+   ],
+   [
+    "body:22",
+    "96127"
+   ],
+   [
+    "body:34",
+    "19001"
+   ],
+   [
+    "body:34",
+    "19001"
+   ],
+   [
+    "body:49.01",
+    "22043"
+   ],
+   [
+    "body:49.2",
+    "22043"
+   ],
+   [
+    "body:49.2",
+    "22043"
+   ],
+   [
+    "body:52.12",
+    "http://laws-lois.justice.gc.ca/eng/acts/Q-1.1/index.html"
+   ],
+   [
+    "body:52.2",
+    "http://laws.justice.gc.ca/eng/acts/N-5/index.html"
+   ],
+   [
+    "body:52.2",
+    "http://laws.justice.gc.ca/eng/acts/N-5/index.html"
+   ],
+   [
+    "body:52.3",
+    "http://laws-lois.justice.gc.ca/eng/acts/C-46/"
+   ],
+   [
+    "body:52.3",
+    "http://laws-lois.justice.gc.ca/eng/acts/L-2/index.html"
+   ],
+   [
+    "body:65",
+    "http://laws-lois.justice.gc.ca/eng/acts/B-1.01/index.html"
+   ],
+   [
+    "body:65",
+    "96412"
+   ],
+   [
+    "body:75",
+    "96165"
+   ],
+   [
+    "body:86.1",
+    "http://laws-lois.justice.gc.ca/eng/const/page-15.html#docCont"
+   ],
+   [
+    "body:86.2",
+    "96210"
+   ],
+   [
+    "body:87",
+    "96244"
+   ],
+   [
+    "body:87",
+    "96359"
+   ],
+   [
+    "body:87",
+    "96359"
+   ],
+   [
+    "body:88",
+    "96138"
+   ],
+   [
+    "body:96",
+    "http://laws-lois.justice.gc.ca/eng/acts/B-1.01/index.html"
+   ],
+   [
+    "body:96",
+    "02057"
+   ],
+   [
+    "body:99",
+    "96138"
+   ],
+   [
+    "body:99",
+    "96138"
+   ],
+   [
+    "body:99",
+    "96138"
+   ],
+   [
+    "body:99",
+    "09013"
+   ],
+   [
+    "body:100",
+    "96030"
+   ],
+   [
+    "body:101",
+    "96165"
+   ],
+   [
+    "body:103",
+    "04045"
+   ],
+   [
+    "body:105",
+    "96385"
+   ],
+   [
+    "body:105",
+    "96244"
+   ],
+   [
+    "body:105",
+    "96385"
+   ],
+   [
+    "body:105",
+    "96388"
+   ],
+   [
+    "body:125",
+    "96338"
+   ],
+   [
+    "body:127",
+    "96238"
+   ],
+   [
+    "body:127",
+    "96244"
+   ]
+  ],
+  "faults": {
+   "defRefs": [
+    [
+     "body:3",
+     "arbitration board"
+    ],
+    [
+     "body:9",
+     "light work"
+    ],
+    [
+     "body:16.2",
+     "consumer price index"
+    ],
+    [
+     "body:19",
+     "administrator"
+    ],
+    [
+     "body:52.12",
+     "specified health practitioner"
+    ],
+    [
+     "body:62",
+     "week of layoff"
+    ],
+    [
+     "body:76.1",
+     "party"
+    ]
+   ],
+   "external": [
+    [
+     "body:1",
+     "http://laws-lois.justice.gc.ca/eng/acts/B-3/"
+    ],
+    [
+     "body:1",
+     "http://laws-lois.justice.gc.ca/eng/acts/C-36/"
+    ],
+    [
+     "body:1",
+     "http://laws-lois.justice.gc.ca/eng/acts/W-11/"
+    ],
+    [
+     "body:16.2",
+     "http://laws-lois.justice.gc.ca/eng/acts/S-19/index.html"
+    ],
+    [
+     "body:22",
+     "http://laws-lois.justice.gc.ca/eng/acts/I-3.3/index.html"
+    ],
+    [
+     "body:52.12",
+     "http://laws-lois.justice.gc.ca/eng/acts/Q-1.1/index.html"
+    ],
+    [
+     "body:52.2",
+     "http://laws.justice.gc.ca/eng/acts/N-5/index.html"
+    ],
+    [
+     "body:52.2",
+     "http://laws.justice.gc.ca/eng/acts/N-5/index.html"
+    ],
+    [
+     "body:52.3",
+     "http://laws-lois.justice.gc.ca/eng/acts/C-46/"
+    ],
+    [
+     "body:52.3",
+     "http://laws-lois.justice.gc.ca/eng/acts/L-2/index.html"
+    ],
+    [
+     "body:65",
+     "http://laws-lois.justice.gc.ca/eng/acts/B-1.01/index.html"
+    ],
+    [
+     "body:86.1",
+     "http://laws-lois.justice.gc.ca/eng/const/page-15.html#docCont"
+    ],
+    [
+     "body:96",
+     "http://laws-lois.justice.gc.ca/eng/acts/B-1.01/index.html"
+    ]
+   ],
+   "internal": []
+  },
+  "internalRefs": [
+   [
+    "body:1",
+    "30"
+   ],
+   [
+    "body:1",
+    "66"
+   ],
+   [
+    "body:1",
+    "68"
+   ],
+   [
+    "body:1",
+    "73"
+   ],
+   [
+    "body:1",
+    "74"
+   ],
+   [
+    "body:1",
+    "76"
+   ],
+   [
+    "body:1",
+    "79"
+   ],
+   [
+    "body:1",
+    "80"
+   ],
+   [
+    "body:1",
+    "100"
+   ],
+   [
+    "body:1",
+    "119"
+   ],
+   [
+    "body:1",
+    "117"
+   ],
+   [
+    "body:1",
+    "37"
+   ],
+   [
+    "body:1",
+    "40"
+   ],
+   [
+    "body:1",
+    "28"
+   ],
+   [
+    "body:1",
+    "98"
+   ],
+   [
+    "body:1",
+    "102"
+   ],
+   [
+    "body:1",
+    "78"
+   ],
+   [
+    "body:1",
+    "42"
+   ],
+   [
+    "body:1",
+    "63"
+   ],
+   [
+    "body:1",
+    "79"
+   ],
+   [
+    "body:1",
+    "30.1"
+   ],
+   [
+    "body:1",
+    "37"
+   ],
+   [
+    "body:1",
+    "52.1"
+   ],
+   [
+    "body:3",
+    "3"
+   ],
+   [
+    "body:3",
+    "3"
+   ],
+   [
+    "body:3",
+    "3"
+   ],
+   [
+    "body:3",
+    "9"
+   ],
+   [
+    "body:3",
+    "10"
+   ],
+   [
+    "body:3",
+    "16"
+   ],
+   [
+    "body:3",
+    "16.1"
+   ],
+   [
+    "body:3",
+    "16.2"
+   ],
+   [
+    "body:3",
+    "17"
+   ],
+   [
+    "body:3",
+    "18"
+   ],
+   [
+    "body:3",
+    "18"
+   ],
+   [
+    "body:3",
+    "20"
+   ],
+   [
+    "body:3",
+    "21"
+   ],
+   [
+    "body:3",
+    "22"
+   ],
+   [
+    "body:3",
+    "23"
+   ],
+   [
+    "body:3",
+    "24"
+   ],
+   [
+    "body:3",
+    "26"
+   ],
+   [
+    "body:3",
+    "27"
+   ],
+   [
+    "body:3",
+    "28"
+   ],
+   [
+    "body:3",
+    "28"
+   ],
+   [
+    "body:3",
+    "30.3"
+   ],
+   [
+    "body:3",
+    "30.4"
+   ],
+   [
+    "body:3",
+    "64"
+   ],
+   [
+    "body:3",
+    "65"
+   ],
+   [
+    "body:3",
+    "67"
+   ],
+   [
+    "body:3",
+    "68"
+   ],
+   [
+    "body:3",
+    "87"
+   ],
+   [
+    "body:3",
+    "88"
+   ],
+   [
+    "body:3",
+    "89"
+   ],
+   [
+    "body:3",
+    "90"
+   ],
+   [
+    "body:3",
+    "91"
+   ],
+   [
+    "body:3",
+    "92"
+   ],
+   [
+    "body:3",
+    "93"
+   ],
+   [
+    "body:3",
+    "94"
+   ],
+   [
+    "body:3",
+    "95"
+   ],
+   [
+    "body:3",
+    "96"
+   ],
+   [
+    "body:3",
+    "97"
+   ],
+   [
+    "body:3",
+    "99"
+   ],
+   [
+    "body:4",
+    "3"
+   ],
+   [
+    "body:16",
+    "16.1"
+   ],
+   [
+    "body:16",
+    "16.2"
+   ],
+   [
+    "body:16.1",
+    "16.2"
+   ],
+   [
+    "body:16.1",
+    "16.2"
+   ],
+   [
+    "body:16.2",
+    "16.1"
+   ],
+   [
+    "body:16.2",
+    "16.1"
+   ],
+   [
+    "body:16.2",
+    "16.1"
+   ],
+   [
+    "body:16.2",
+    "16.1"
+   ],
+   [
+    "body:30.2",
+    "30.1"
+   ],
+   [
+    "body:30.2",
+    "30.1"
+   ],
+   [
+    "body:30.2",
+    "30.1"
+   ],
+   [
+    "body:30.2",
+    "79"
+   ],
+   [
+    "body:30.2",
+    "98"
+   ],
+   [
+    "body:30.2",
+    "30.1"
+   ],
+   [
+    "body:30.4",
+    "30.3"
+   ],
+   [
+    "body:35",
+    "40"
+   ],
+   [
+    "body:35",
+    "37"
+   ],
+   [
+    "body:37",
+    "35"
+   ],
+   [
+    "body:37",
+    "36"
+   ],
+   [
+    "body:37",
+    "40"
+   ],
+   [
+    "body:37",
+    "36"
+   ],
+   [
+    "body:37",
+    "4"
+   ],
+   [
+    "body:40",
+    "37"
+   ],
+   [
+    "body:40",
+    "37"
+   ],
+   [
+    "body:42",
+    "17"
+   ],
+   [
+    "body:42",
+    "37"
+   ],
+   [
+    "body:42",
+    "40"
+   ],
+   [
+    "body:44",
+    "45"
+   ],
+   [
+    "body:44",
+    "46"
+   ],
+   [
+    "body:44",
+    "37"
+   ],
+   [
+    "body:45",
+    "48"
+   ],
+   [
+    "body:46",
+    "45"
+   ],
+   [
+    "body:49.2",
+    "49.01"
+   ],
+   [
+    "body:49.2",
+    "50"
+   ],
+   [
+    "body:49.2",
+    "51"
+   ],
+   [
+    "body:49.2",
+    "52.1"
+   ],
+   [
+    "body:49.2",
+    "52.11"
+   ],
+   [
+    "body:49.2",
+    "52.12"
+   ],
+   [
+    "body:49.2",
+    "52.13"
+   ],
+   [
+    "body:51",
+    "50"
+   ],
+   [
+    "body:51",
+    "50"
+   ],
+   [
+    "body:51",
+    "50"
+   ],
+   [
+    "body:51",
+    "50"
+   ],
+   [
+    "body:51",
+    "50"
+   ],
+   [
+    "body:52.12",
+    "52.13"
+   ],
+   [
+    "body:52.12",
+    "49.2"
+   ],
+   [
+    "body:52.3",
+    "52.4"
+   ],
+   [
+    "body:55",
+    "54"
+   ],
+   [
+    "body:56",
+    "63"
+   ],
+   [
+    "body:56",
+    "64"
+   ],
+   [
+    "body:56",
+    "52.2"
+   ],
+   [
+    "body:58",
+    "18"
+   ],
+   [
+    "body:59",
+    "57"
+   ],
+   [
+    "body:60",
+    "57"
+   ],
+   [
+    "body:60",
+    "58"
+   ],
+   [
+    "body:64",
+    "63"
+   ],
+   [
+    "body:65",
+    "63"
+   ],
+   [
+    "body:65",
+    "64"
+   ],
+   [
+    "body:65",
+    "63"
+   ],
+   [
+    "body:65",
+    "64"
+   ],
+   [
+    "body:68",
+    "64"
+   ],
+   [
+    "body:68",
+    "64"
+   ],
+   [
+    "body:68",
+    "63"
+   ],
+   [
+    "body:71",
+    "64"
+   ],
+   [
+    "body:72",
+    "17"
+   ],
+   [
+    "body:72",
+    "25"
+   ],
+   [
+    "body:72",
+    "33"
+   ],
+   [
+    "body:72",
+    "34"
+   ],
+   [
+    "body:72",
+    "35"
+   ],
+   [
+    "body:72",
+    "36"
+   ],
+   [
+    "body:72",
+    "40"
+   ],
+   [
+    "body:72",
+    "37"
+   ],
+   [
+    "body:72",
+    "64"
+   ],
+   [
+    "body:73",
+    "72"
+   ],
+   [
+    "body:73",
+    "2"
+   ],
+   [
+    "body:73",
+    "4"
+   ],
+   [
+    "body:73",
+    "64"
+   ],
+   [
+    "body:74",
+    "127"
+   ],
+   [
+    "body:74",
+    "8"
+   ],
+   [
+    "body:74",
+    "10"
+   ],
+   [
+    "body:74",
+    "11"
+   ],
+   [
+    "body:76",
+    "74"
+   ],
+   [
+    "body:76",
+    "74"
+   ],
+   [
+    "body:76",
+    "3"
+   ],
+   [
+    "body:76",
+    "78"
+   ],
+   [
+    "body:76",
+    "3"
+   ],
+   [
+    "body:76",
+    "78"
+   ],
+   [
+    "body:76.1",
+    "74"
+   ],
+   [
+    "body:76.1",
+    "78.1"
+   ],
+   [
+    "body:76.1",
+    "79"
+   ],
+   [
+    "body:76.1",
+    "79"
+   ],
+   [
+    "body:76.1",
+    "112"
+   ],
+   [
+    "body:77.1",
+    "73.1"
+   ],
+   [
+    "body:77.1",
+    "76"
+   ],
+   [
+    "body:77.1",
+    "86"
+   ],
+   [
+    "body:78",
+    "73.1"
+   ],
+   [
+    "body:78",
+    "74"
+   ],
+   [
+    "body:78",
+    "76.1"
+   ],
+   [
+    "body:78",
+    "91"
+   ],
+   [
+    "body:78",
+    "4"
+   ],
+   [
+    "body:78.1",
+    "79"
+   ],
+   [
+    "body:79",
+    "85"
+   ],
+   [
+    "body:79",
+    "8"
+   ],
+   [
+    "body:79",
+    "83"
+   ],
+   [
+    "body:79",
+    "39"
+   ],
+   [
+    "body:80",
+    "74"
+   ],
+   [
+    "body:84.2",
+    "84"
+   ],
+   [
+    "body:84.2",
+    "84.1"
+   ],
+   [
+    "body:85",
+    "120"
+   ],
+   [
+    "body:87",
+    "91"
+   ],
+   [
+    "body:88",
+    "79"
+   ],
+   [
+    "body:88",
+    "78"
+   ],
+   [
+    "body:88",
+    "112"
+   ],
+   [
+    "body:88",
+    "113"
+   ],
+   [
+    "body:88",
+    "100"
+   ],
+   [
+    "body:90",
+    "89"
+   ],
+   [
+    "body:90",
+    "89"
+   ],
+   [
+    "body:91",
+    "86"
+   ],
+   [
+    "body:91",
+    "113"
+   ],
+   [
+    "body:91",
+    "115"
+   ],
+   [
+    "body:91",
+    "116"
+   ],
+   [
+    "body:91",
+    "119"
+   ],
+   [
+    "body:91",
+    "116"
+   ],
+   [
+    "body:92",
+    "91"
+   ],
+   [
+    "body:92",
+    "86"
+   ],
+   [
+    "body:92",
+    "115"
+   ],
+   [
+    "body:92",
+    "116"
+   ],
+   [
+    "body:92",
+    "119"
+   ],
+   [
+    "body:93",
+    "92"
+   ],
+   [
+    "body:94",
+    "92"
+   ],
+   [
+    "body:96",
+    "63"
+   ],
+   [
+    "body:96",
+    "95"
+   ],
+   [
+    "body:98",
+    "79"
+   ],
+   [
+    "body:98",
+    "79"
+   ],
+   [
+    "body:98",
+    "79"
+   ],
+   [
+    "body:98",
+    "125"
+   ],
+   [
+    "body:99",
+    "78"
+   ],
+   [
+    "body:99",
+    "26"
+   ],
+   [
+    "body:105",
+    "102"
+   ],
+   [
+    "body:109",
+    "120"
+   ],
+   [
+    "body:112",
+    "122"
+   ],
+   [
+    "body:112",
+    "86"
+   ],
+   [
+    "body:112",
+    "91"
+   ],
+   [
+    "body:112",
+    "119"
+   ],
+   [
+    "body:114",
+    "112"
+   ],
+   [
+    "body:114",
+    "76.1"
+   ],
+   [
+    "body:115",
+    "76.1"
+   ],
+   [
+    "body:118",
+    "82"
+   ],
+   [
+    "body:119",
+    "81"
+   ],
+   [
+    "body:119",
+    "122"
+   ],
+   [
+    "body:119",
+    "113"
+   ],
+   [
+    "body:120",
+    "85"
+   ],
+   [
+    "body:120",
+    "109"
+   ],
+   [
+    "body:122",
+    "30.1"
+   ],
+   [
+    "body:122",
+    "78.1"
+   ],
+   [
+    "body:122",
+    "30.1"
+   ],
+   [
+    "body:122",
+    "78.1"
+   ],
+   [
+    "body:122",
+    "30.1"
+   ],
+   [
+    "body:122",
+    "78.1"
+   ],
+   [
+    "body:126",
+    "9"
+   ],
+   [
+    "body:126",
+    "9"
+   ],
+   [
+    "body:126",
+    "9.1"
+   ],
+   [
+    "body:127",
+    "3.1"
+   ],
+   [
+    "body:127",
+    "9.1"
+   ],
+   [
+    "body:127",
+    "16.1"
+   ],
+   [
+    "body:127",
+    "16.2"
+   ],
+   [
+    "body:127",
+    "16.1"
+   ],
+   [
+    "body:127",
+    "16.2"
+   ],
+   [
+    "body:127",
+    "16.2"
+   ],
+   [
+    "body:127",
+    "74"
+   ],
+   [
+    "body:127",
+    "88"
+   ],
+   [
+    "body:127",
+    "100"
+   ],
+   [
+    "body:127",
+    "112"
+   ],
+   [
+    "body:127",
+    "30.1"
+   ],
+   [
+    "body:127",
+    "52.1"
+   ],
+   [
+    "body:127",
+    "52.2"
+   ],
+   [
+    "body:127",
+    "49.01"
+   ],
+   [
+    "body:127",
+    "49.01"
+   ],
+   [
+    "body:127",
+    "49.1"
+   ],
+   [
+    "body:127",
+    "52.13"
+   ],
+   [
+    "body:127",
+    "52.5"
+   ],
+   [
+    "body:127",
+    "49.2"
+   ],
+   [
+    "body:127",
+    "122"
+   ]
+  ],
+  "sectionCount": 157,
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [
+     "ss:(1)",
+     "def:assignment of wages",
+     "def:collective agreement",
+     "def:conditions of employment",
+     "def:construction",
+     "def:day",
+     "p:(a)",
+     "p:(b)",
+     "def:determination",
+     "def:director",
+     "def:domestic worker",
+     "def:employee",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "def:employer",
+     "p:(a)",
+     "p:(b)",
+     "def:employment agency",
+     "p:(a)",
+     "p:(b)",
+     "def:farm labour contractor",
+     "def:former act",
+     "def:gratuity",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "def:immediate family",
+     "p:(a)",
+     "p:(a.1)",
+     "p:(b)",
+     "def:insolvency act",
+     "def:labour relations board",
+     "def:online platform worker",
+     "def:overtime wages",
+     "def:pay period",
+     "def:payroll record",
+     "def:penalty",
+     "def:producer",
+     "def:regular wage",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "def:representative member",
+     "def:right of recall",
+     "def:settlement agreement",
+     "def:special clothing",
+     "def:spouse",
+     "p:(a)",
+     "p:(b)",
+     "def:statutory holiday",
+     "def:talent agency",
+     "def:temporary layoff",
+     "p:(a)",
+     "p:(b)",
+     "def:termination of employment",
+     "def:termination pay",
+     "def:time bank",
+     "def:trade union",
+     "def:tribunal",
+     "def:wages",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "p:(i)",
+     "p:(j)",
+     "def:week",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "def:work",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "3",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(2.1)",
+     "ss:(3)",
+     "ss:(4) and (5)",
+     "ss:(6)",
+     "ss:(7)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(8)",
+     "ss:(9)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "3.1",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "4",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "5",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "6",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "7",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "8",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "9",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "9.1",
+    "subs": [
+     "ss:(1)",
+     "def:hazardous industry",
+     "def:hazardous work",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "10",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "11",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "12",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "13",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "14",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "15",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "16",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "16.1",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "16.2",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "17",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "18",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "19",
+    "subs": [
+     "ss:(1)",
+     "ss:(1.1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "20",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "21",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "22",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "23",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "24",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "25",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "26",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "27",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "p:(i)",
+     "p:(j)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "28",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "p:(i)",
+     "p:(j)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "29",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "30",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "30.1",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "30.2",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "30.3",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "30.4",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "31",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "32",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "33",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "34",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "35",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "36",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "37",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "sp:(v)",
+     "sp:(vi)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)",
+     "ss:(7)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(8)",
+     "ss:(9)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(10)",
+     "ss:(11)",
+     "ss:(12)",
+     "ss:(13)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(14)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "38",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "39",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "40",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "41",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "42",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(3.1)",
+     "ss:(3.2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "43",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "44",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "45",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "46",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "47",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "48",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "49",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "49.01",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(c)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(7)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(8)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(9)",
+     "ss:(10)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "49.1",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "49.2",
+    "subs": [
+     "ss:(1)",
+     "def:health practitioner",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "def:health-related leave",
+     "def:specified circumstances",
+     "def:specified health record",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "50",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(1.1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "51",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.1",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(6)",
+     "ss:(7)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.11",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(5)",
+     "ss:(6)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(7)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(8)",
+     "ss:(9)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.12",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "p:(c)",
+     "ss:(1.1)",
+     "ss:(2)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.121",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "52.13",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "ss:(7)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.2",
+    "subs": [
+     "ss:(1)",
+     "def:canadian forces",
+     "def:reservist",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "p:(c)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "ss:(6)",
+     "ss:(7)",
+     "ss:(8)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.3",
+    "subs": [
+     "ss:(1)",
+     "def:child",
+     "def:crime",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(6)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "ss:(7)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.4",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(6)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "52.5",
+    "subs": [
+     "ss:(1)",
+     "def:child",
+     "def:domestic or sexual violence",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(d)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "def:eligible person",
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "p:(c)",
+     "def:family member",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)",
+     "def:intimate partner",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(4.1)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(5.1)",
+     "ss:(5.2)",
+     "ss:(6)",
+     "ss:(7)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "53",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "54",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "55",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "56",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "57",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "58",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "59",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "60",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "61",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "62",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "63",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(5)",
+     "ss:(6)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "64",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "65",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(a.1)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "66",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "67",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "68",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "69-70",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "71",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "72",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "p:(h.1)",
+     "p:(i)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "73",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(1.1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "73.1",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "74",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(3.1)",
+     "ss:(4)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "75",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "76",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "ss:(4)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(6)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(7)",
+     "ss:(8)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "76.1",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "77",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "77.1",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "sp:(i)",
+     "sp:(ii)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "78",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "78.1",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "78.2",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "79",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "ss:(7)",
+     "ss:(8)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "80",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(1.1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "81",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(1.1)",
+     "ss:(1.2)",
+     "ss:(1.3)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "82",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "83",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "84",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "84.1",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "84.2",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "84.3",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "85",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "86",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "86.1",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "86.2",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "87",
+    "subs": [
+     "ss:(1)",
+     "ss:(1.1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "88",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "ss:(7)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(8)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "89",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "90",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "91",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(3.1)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "92",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "93",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "94",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "95",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "96",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(2.1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)",
+     "def:director",
+     "def:officer",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "def:corporation"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "97",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "98",
+    "subs": [
+     "ss:(1)",
+     "ss:(1.1)",
+     "ss:(1.2)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "99",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(d)",
+     "ss:(6)",
+     "ss:(7)",
+     "ss:(8)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "100",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "101",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "101.1",
+    "subs": [
+     "p:(a)",
+     "p:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "102",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "103",
+    "subs": [
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "sp:(v)",
+     "sp:(vi)",
+     "sp:(vii)",
+     "sp:(viii)",
+     "sp:(ix)",
+     "sp:(x)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "p:(i)",
+     "p:(j)",
+     "p:(k)",
+     "p:(l)",
+     "p:(m)",
+     "p:(n)",
+     "p:(o)",
+     "p:(p)",
+     "p:(q)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "104",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "105",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "106",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "ss:(7)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "107-108",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "109",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "110",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "111",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "112",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(a.1)",
+     "sp:(i)",
+     "sp:(i.1)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(3.1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(5)",
+     "ss:(5.1)",
+     "ss:(6)",
+     "ss:(7)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "113",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "114",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(h)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2.1)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "115",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "116",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(2.1)",
+     "ss:(2.2)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "117",
+    "subs": [
+     "ss:(1)",
+     "ss:(2) and (3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "ss:(5)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(6)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "118",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "119",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(2)",
+     "ss:(3)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(7)",
+     "ss:(8)",
+     "ss:(9)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "120",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "121",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "122",
+    "subs": [
+     "ss:(1)",
+     "p:(a)",
+     "p:(b)",
+     "p:(c)",
+     "p:(d)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "123",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "124",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "125",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "126",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(b)",
+     "ss:(3)",
+     "ss:(4)",
+     "p:(a)",
+     "p:(b)",
+     "p:(b.1)",
+     "p:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "127",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "p:(a)",
+     "p:(a.1)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(b)",
+     "p:(b.01)",
+     "p:(b.02)",
+     "p:(b.1)",
+     "p:(b.2)",
+     "p:(c)",
+     "sp:(i)",
+     "sp:(i.1)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "p:(d)",
+     "p:(e)",
+     "p:(f)",
+     "p:(g)",
+     "p:(g.1)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(h)",
+     "p:(i)",
+     "p:(j)",
+     "p:(k)",
+     "p:(l)",
+     "p:(m)",
+     "p:(m.1)",
+     "p:(n)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(n.1)",
+     "p:(o)",
+     "p:(p)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "p:(p.1)",
+     "p:(q)",
+     "p:(r)",
+     "p:(s)",
+     "p:(t)",
+     "p:(u)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "p:(u.01)",
+     "p:(u.02)",
+     "p:(u.1)",
+     "sp:(i)",
+     "sp:(ii)",
+     "p:(u.2)",
+     "sp:(i)",
+     "sp:(ii)",
+     "sp:(iii)",
+     "sp:(iv)",
+     "p:(v)",
+     "p:(w)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "128-129",
+    "subs": []
+   }
+  ],
+  "subdivisionCount": 1238,
+  "tableRefs": {
+   "defRefs": [],
+   "external": [],
+   "internal": [
+    [
+     "body:3",
+     "25"
+    ],
+    [
+     "body:3",
+     "63"
+    ],
+    [
+     "body:3",
+     "25"
+    ],
+    [
+     "body:3",
+     "37"
+    ],
+    [
+     "body:3",
+     "63"
+    ]
+   ]
+  }
+ }
+}
