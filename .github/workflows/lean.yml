@@ -1,0 +1,44 @@
+# CI for lean-british-columbia-law.
+#
+# What a green run proves:
+#   - the hand-written library (BcLaw: Basic, Index) builds under
+#     the pinned toolchain;
+#   - no sorry or native_decide appears in BcLaw/;
+#   - the smoke shards listed below kernel-check.
+#
+# What a green run does NOT prove: it is not a full-corpus proof.
+# CI kernel-checks only the smoke subset. The full shard
+# verification is the recorded local run in results/build-log.txt.
+# The golden corpus check (tools/check-golden.py) also runs
+# locally: it compares against the source cache in src-data/,
+# which is not in this repo (see REPRODUCE.md).
+
+name: lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the hand-written library
+        uses: leanprover/lean-action@v1
+        with:
+          build-args: "BcLaw"
+      - name: No sorry or native_decide in BcLaw/
+        run: |
+          if grep -rnE 'sorry|native_decide' BcLaw/; then
+            echo "sorry/native_decide found in BcLaw/" >&2
+            exit 1
+          fi
+      - name: Smoke shards
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          for f in Gen/acts-01.lean Gen/regs-01.lean; do
+            echo "checking $f"
+            lake env lean "$f"
+          done
