@@ -1,0 +1,17 @@
+[
+  {
+    "id": "bc-96103",
+    "slug": "british-columbia",
+    "repo": "lean-british-columbia-law",
+    "code": "96103",
+    "title": "CiviX 96103 · s. 1",
+    "anchor": "body:1",
+    "languages": [
+      "en"
+    ],
+    "file": "golden/96103.json",
+    "sha256": "68a74a494dcfd43722fba8d406463d5694577b46d4059366d5050f7845e5a558",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "review": "Distinguish XML tags from inferred references. Record Vancouver adoption separately."
+  }
+]
