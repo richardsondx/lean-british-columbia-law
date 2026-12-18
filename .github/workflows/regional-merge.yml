@@ -1,0 +1,20 @@
+name: Notify central regional approval worker
+on:
+  pull_request_target:
+    types: [closed]
+permissions: {}
+jobs:
+  notify:
+    if: github.event.pull_request.merged && github.event.pull_request.base.ref == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      # No checkout, PR data, code execution or write token for source contents.
+      - name: Request a fresh central scan
+        env:
+          GH_TOKEN: ${{ secrets.REGIONAL_SIGNAL_TOKEN }}
+        run: |
+          if [ -n "$GH_TOKEN" ]; then
+            gh workflow run regional-merges.yml --repo richardsondx/lean-canadian-law --ref main
+          else
+            echo 'Scheduled central scan will reconcile this merge.'
+          fi

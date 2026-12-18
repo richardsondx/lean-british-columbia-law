@@ -1,0 +1,226 @@
+[
+  {
+    "id": "bc-25024",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "25024",
+    "sections": {
+      "en": [
+        "1-46",
+        "47-51",
+        "59"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/acts-03.lean"
+    }
+  },
+  {
+    "id": "bc-96117",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "96117",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/acts-05.lean"
+    }
+  },
+  {
+    "id": "bc-96311",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "96311",
+    "sections": {
+      "en": [
+        "1-2",
+        "3-10",
+        "11–33",
+        "34",
+        "35-43",
+        "44-51"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/acts-07.lean"
+    }
+  },
+  {
+    "id": "bc-96337",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "96337",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "3.1",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/acts-13.lean"
+    }
+  },
+  {
+    "id": "bc-105-2022",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "105_2022",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-01.lean"
+    }
+  },
+  {
+    "id": "bc-264-84",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "264_84",
+    "sections": {
+      "en": [
+        "1"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-01.lean"
+    }
+  },
+  {
+    "id": "bc-133-2016",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "133_2016",
+    "sections": {
+      "en": [
+        "1",
+        "1.1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-01.lean"
+    }
+  },
+  {
+    "id": "bc-248-2024",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "248_2024",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-06.lean"
+    }
+  },
+  {
+    "id": "bc-249-2024",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "249_2024",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-06.lean"
+    }
+  },
+  {
+    "id": "bc-133-2023",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "133_2023",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-07.lean"
+    }
+  },
+  {
+    "id": "bc-357-2005",
+    "revision": "5bbab5dc55ebac668681df39ab25d678197c7801",
+    "instrument": "357_2005",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-08.lean"
+    }
+  }
+]

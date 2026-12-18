@@ -1,0 +1,19 @@
+name: Central claim routing
+on:
+  issues:
+    types: [opened, reopened, edited]
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+concurrency: regional-claim-${{ github.event.issue.number }}
+jobs:
+  route:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/regional_route.py --apply
+        env:
+          GH_TOKEN: ${{ github.token }}
