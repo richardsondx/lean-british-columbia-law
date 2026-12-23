@@ -62,7 +62,8 @@ For the purposes of section 8 (b) [application to organizations] of the Act, the
 
 ### Schedule
 
-| Column 1Organization | Column 2Effective date |
+| Column 1 Organization | Column 2 Effective date |
+| --- | --- |
 | BC Family Maintenance Agency Ltd. | September 1, 2024 |
 | BC Financial Services Authority | September 1, 2023 |
 | BC Games Society | September 1, 2023 |
