@@ -48,7 +48,8 @@ For the purposes of conducting a risk analysis under section 20 (1) (b) [risk-ba
 ### 3 · General risk for major occupancy classifications
 
 For the purposes of conducting a risk analysis under section 20 (1) (b) [risk-based compliance monitoring system] of the Act, the general risk for each major occupancy classification set out in column 1 of the table is the general risk set out opposite it in column 3, as follows:
-| Column 1Major occupancy classification | Column 2Description | Column 3General risk |
+| Column 1 Major occupancy classification | Column 2 Description | Column 3 General risk |
+| --- | --- | --- |
 | A1 | Assembly occupancies intended for the production and viewing of the performing arts | Low |
 | A2-I | Assembly occupancies not elsewhere classified in Group A, and including art galleries, libraries, court rooms, gymnasiums, passenger trains, recreation or sports complexes, restaurants and community halls | Low |
 | A2-II | Places of worship, day care facilities and schools | Medium |
