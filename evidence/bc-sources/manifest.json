@@ -1,0 +1,200 @@
+[
+  {
+    "block": "bc-96103",
+    "title": "Ecological Reserve Act",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96103_01/xml",
+    "file": "evidence/bc-sources/96103_01.xml",
+    "sha256": "9fcedcc73edba0fae8b1c90c1afcb2b376c08c510f4f3f57701e5c6b3c03bb3f",
+    "sections": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "5.1",
+      "6",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "7",
+      "7.01",
+      "7.1",
+      "7.2",
+      "8",
+      "9",
+      "10"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-25024",
+    "title": "Construction Prompt Payment Act",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/25024/xml",
+    "file": "evidence/bc-sources/25024.xml",
+    "sha256": "6573d7ac03fb7183f0070245f6a074d3b3e8b35595bd9553f27df2fecc30c4d5",
+    "sections": [
+      "1-46",
+      "47-51",
+      "59"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-96117",
+    "title": "Environment and Land Use Act",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96117_01/xml",
+    "file": "evidence/bc-sources/96117_01.xml",
+    "sha256": "54e83ceb4d43815351c614e6e5430ddfcd02de99db974d5145a50dd96ed4ff51",
+    "sections": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-96311",
+    "title": "Government Buildings Act",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96311_01/xml",
+    "file": "evidence/bc-sources/96311_01.xml",
+    "sha256": "8ed889ad009e7efbea0a80648b1dcde83c24a6b3d027689e85d1bedc213b24e0",
+    "sections": [
+      "1-2",
+      "3-10",
+      "11\u201333",
+      "34",
+      "35-43",
+      "44-51"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-96337",
+    "title": "Occupiers Liability Act",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96337_01/xml",
+    "file": "evidence/bc-sources/96337_01.xml",
+    "sha256": "f8538b38f8896d7283e7fae4869f3b0082a8a3ad5c50c02096fdf48ef7b26d63",
+    "sections": [
+      "1",
+      "2",
+      "3",
+      "3.1",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-105-2022",
+    "title": "Accessible British Columbia Regulation",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/105_2022/xml",
+    "file": "evidence/bc-sources/105_2022.xml",
+    "sha256": "57621b2da831e1fcde1acaefe8a06009ca7f7234af226d8093b80789e2db8fde",
+    "sections": [
+      "1",
+      "2",
+      "3"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-264-84",
+    "title": "'Residential Building' Regulation",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/264_84/xml",
+    "file": "evidence/bc-sources/264_84.xml",
+    "sha256": "3750ba977fe376ef3c9225d9b4a1078423bbb1c4a2f10a1cd6f34040353f7df6",
+    "sections": [
+      "1"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-133-2016",
+    "title": "Building Act Administrative Regulation",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/133_2016/xml",
+    "file": "evidence/bc-sources/133_2016.xml",
+    "sha256": "cbeb0947db5355efaba4bcc9cef1adc7790abdc687d769da660137a0df792fc8",
+    "sections": [
+      "1",
+      "1.1",
+      "2",
+      "3",
+      "4"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-248-2024",
+    "title": "Fire Safety Regulation",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/248_2024/xml",
+    "file": "evidence/bc-sources/248_2024.xml",
+    "sha256": "23d5d8cb4ca038fda8512809d18a0d31acc16b8a2145dc0cb2fcd0724a422d41",
+    "sections": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-249-2024",
+    "title": "Fire Safety (Risk Analysis for  Compliance Monitoring) Regulation",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/249_2024/xml",
+    "file": "evidence/bc-sources/249_2024.xml",
+    "sha256": "80198462eb93cdd3c3718499ddfb69df1adbfef818826fbb4ff2e55ad03afa18",
+    "sections": [
+      "1",
+      "2",
+      "3"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-133-2023",
+    "title": "Housing Supply Regulation",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/133_2023/xml",
+    "file": "evidence/bc-sources/133_2023.xml",
+    "sha256": "e6caf7e4777d85760235f081d2cd693b1871b5ffc7ea1a0089966c8371d59b58",
+    "sections": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "status": "draft"
+  },
+  {
+    "block": "bc-357-2005",
+    "title": "Land Use Objectives Regulation",
+    "source": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/357_2005/xml",
+    "file": "evidence/bc-sources/357_2005.xml",
+    "sha256": "c65e80b7ed7e038a829f647920c68761be22df10eae9c59c44bde7e48b6fd058",
+    "sections": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "status": "draft"
+  }
+]
