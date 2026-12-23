@@ -1,7 +1,5 @@
 # Housing Supply Regulation
 
-Claim: [#2065](https://github.com/richardsondx/lean-canadian-law/issues/2065)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/133_2023/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `e6caf7e4777d85760235f081d2cd693b1871b5ffc7ea1a0089966c8371d59b58`.
