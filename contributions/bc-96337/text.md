@@ -1,7 +1,5 @@
 # Occupiers Liability Act
 
-Claim: [#2059](https://github.com/richardsondx/lean-canadian-law/issues/2059)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96337_01/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `f8538b38f8896d7283e7fae4869f3b0082a8a3ad5c50c02096fdf48ef7b26d63`.
