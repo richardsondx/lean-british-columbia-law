@@ -1,7 +1,5 @@
 # 'Residential Building' Regulation
 
-Claim: [#2061](https://github.com/richardsondx/lean-canadian-law/issues/2061)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/264_84/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `3750ba977fe376ef3c9225d9b4a1078423bbb1c4a2f10a1cd6f34040353f7df6`.
