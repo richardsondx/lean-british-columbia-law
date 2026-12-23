@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- This information is licensed under the Queen's Printer License of British Columbia found: www.bclaws.ca/standards/2014/QP-License_1.0.html. Please review the license terms carefully. --><act:act xmlns:act="http://www.gov.bc.ca/2013/legislation/act" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bcl="http://www.gov.bc.ca/2013/bclegislation" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:in="http://www.qp.gov.bc.ca/2013/inline" xmlns:fun="http://www.bclaws.ca/xslt/functions" xmlns:oasis="http://docs.oasis-open.org/ns/oasis-exchange/table" xmlns:reg="http://www.gov.bc.ca/2013/legislation/regulation" id="25024" xsi:schemaLocation="https://www.gov.bc.ca/2013/legislation/act http://standards.qp.gov.bc.ca/standards/2013/act_1.0.xsd">
+  <act:title>Construction Prompt Payment Act</act:title>
+  <act:chapter>24</act:chapter>
+  <act:yearenacted>2025</act:yearenacted>
+  <act:assentedto>November 27, 2025</act:assentedto>
+  <act:currency>
+    <act:tlcDirPath>781755088/36033577/1311463335</act:tlcDirPath>
+    <act:tlc>E4tlc25024</act:tlc>
+  </act:currency>
+  <act:content>
+    <bcl:part id="d2e20">
+      <bcl:num>1–5</bcl:num>
+      <bcl:section id="d2e30">
+        <bcl:marginalnote>Not in force</bcl:marginalnote>
+        <bcl:num>1-46</bcl:num>
+        <bcl:text>[Not in force.]</bcl:text>
+      </bcl:section>
+    </bcl:part>
+    <bcl:part id="d2e2281">
+      <bcl:num>6</bcl:num>
+      <bcl:text>General</bcl:text>
+      <bcl:section id="d2e2287">
+        <bcl:marginalnote>Not in force</bcl:marginalnote>
+        <bcl:num>47-51</bcl:num>
+        <bcl:text>[Not in force.]</bcl:text>
+      </bcl:section>
+      <bcl:conseqhead>
+        <bcl:text>Consequential and Related Amendments</bcl:text>
+        <bcl:num>52-58</bcl:num>
+        <bcl:conseqnote>
+          <bcl:editorialnote>
+            <in:em>[Note: See Table of Legislative Changes for the status of sections 52 to 58.]</in:em>
+          </bcl:editorialnote>
+        </bcl:conseqnote>
+        <oasis:table style="1" id="d1e12443">
+          <oasis:tgroup cols="3">
+            <oasis:colspec colname="c1" colnum="1" align="center" border="0"/>
+            <oasis:colspec colname="c2" colnum="2" align="center" border="0"/>
+            <oasis:colspec colname="c3" colnum="3" align="center" border="0"/>
+            <oasis:tbody>
+              <oasis:trow>
+                <oasis:entry colname="c1" align="center">
+                  <oasis:line>
+                    <in:strong>Section(s)</in:strong>
+                  </oasis:line>
+                </oasis:entry>
+                <oasis:entry colname="c2" width="35">
+                  <oasis:line/>
+                </oasis:entry>
+                <oasis:entry colname="c3" align="center" width="400">
+                  <oasis:line>
+                    <in:strong>Affected Act</in:strong>
+                  </oasis:line>
+                </oasis:entry>
+              </oasis:trow>
+              <oasis:trow>
+                <oasis:entry colname="c1" align="right">
+                  <oasis:line>
+                    <in:em>52–57</in:em>
+                  </oasis:line>
+                </oasis:entry>
+                <oasis:entry colname="c2">
+                  <oasis:line/>
+                </oasis:entry>
+                <oasis:entry colname="c3">
+                  <oasis:line>
+                    <bcl:link resource="leg" xlink:href="/legislation/E4tlc97045" xlink:type="locator">
+                      <in:doc>Builders Lien Act</in:doc>
+                    </bcl:link>
+                  </oasis:line>
+                </oasis:entry>
+              </oasis:trow>
+              <oasis:trow>
+                <oasis:entry colname="c1" align="right">
+                  <oasis:line>
+                    <in:em>58</in:em>
+                  </oasis:line>
+                </oasis:entry>
+                <oasis:entry colname="c2">
+                  <oasis:line/>
+                </oasis:entry>
+                <oasis:entry colname="c3">
+                  <oasis:line>
+                    <bcl:link resource="leg" xlink:href="/legislation/E4tlc98043" xlink:type="locator">
+                      <in:doc>Strata Property Act</in:doc>
+                    </bcl:link>
+                  </oasis:line>
+                </oasis:entry>
+              </oasis:trow>
+            </oasis:tbody>
+          </oasis:tgroup>
+        </oasis:table>
+      </bcl:conseqhead>
+      <bcl:section id="d1e12865">
+        <bcl:marginalnote>Commencement</bcl:marginalnote>
+        <bcl:num>59</bcl:num>
+        <bcl:text>This Act comes into force by regulation of the Lieutenant Governor in Council.</bcl:text>
+      </bcl:section>
+    </bcl:part>
+  </act:content>
+</act:act>

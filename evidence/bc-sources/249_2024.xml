@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- This information is licensed under the Queen's Printer License of British Columbia found: www.bclaws.ca/standards/2014/QP-License_1.0.html. Please review the license terms carefully. --><reg:regulation xmlns:reg="http://www.gov.bc.ca/2013/legislation/regulation" xmlns:act="http://www.gov.bc.ca/2013/legislation/act" xmlns:oasis="http://docs.oasis-open.org/ns/oasis-exchange/table" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bcl="http://www.gov.bc.ca/2013/bclegislation" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:in="http://www.qp.gov.bc.ca/2013/inline" xmlns:fun="http://www.bclaws.ca/xslt/functions" id="249_2024" xsi:schemaLocation="http://www.gov.bc.ca/2013/legislation/regulation    http://standards.qp.gov.bc.ca/standards/2013/regulation_1.0.xsd">
+  <reg:amend effective="2024-08-01" regnum="249/2024" bullId="2024bull28" hasGreenSheet="no" added="2024-10-29"/>
+  <reg:regnum>249/2024</reg:regnum>
+  <reg:oic>M272/2024</reg:oic>
+  <reg:deposited>August 1, 2024</reg:deposited>
+  <reg:acttitle>Fire Safety Act</reg:acttitle>
+  <reg:title>Fire Safety (Risk Analysis for<in:br/> Compliance Monitoring) Regulation</reg:title>
+  <reg:content>
+    <bcl:section id="d0e27">
+      <bcl:marginalnote>Definitions</bcl:marginalnote>
+      <bcl:num>1</bcl:num>
+      <bcl:text>In this regulation:</bcl:text>
+      <bcl:definition id="d0e38">
+        <bcl:text>
+          <in:term>Act</in:term> means the <bcl:link resource="leg" xlink:href="/legislation/16019" xlink:type="locator"><in:doc>Fire Safety Act</in:doc></bcl:link>;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e51">
+        <bcl:text>
+          <in:term>assembly occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e59">
+        <bcl:text>
+          <in:term>business and personal services occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e67">
+        <bcl:text>
+          <in:term>care occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e75">
+        <bcl:text>
+          <in:term>detention occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e83">
+        <bcl:text>
+          <in:term>general risk</in:term> means the level of risk associated with the major occupancy of a public building under section 3;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e91">
+        <bcl:text>
+          <in:term>high-hazard industrial occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e99">
+        <bcl:text>
+          <in:term>liquor primary licence</in:term> has the same meaning as in the Liquor Control and Licensing Regulation;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e107">
+        <bcl:text>
+          <in:term>low-hazard industrial occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e115">
+        <bcl:text>
+          <in:term>major occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code except that the definition there is to be read as if it were as set out in the table in section 3 of this regulation;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e123">
+        <bcl:text>
+          <in:term>medium-hazard industrial occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e131">
+        <bcl:text>
+          <in:term>mercantile occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e139">
+        <bcl:text>
+          <in:term>residential occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e147">
+        <bcl:text>
+          <in:term>specific risk</in:term> means a risk factor associated with a characteristic or condition of a public building or the use of a public building;</bcl:text>
+      </bcl:definition>
+      <bcl:definition id="d0e155">
+        <bcl:text>
+          <in:term>treatment occupancy</in:term> has the same meaning as in section 1.4.1.2 of Division A of the British Columbia Fire Code.</bcl:text>
+      </bcl:definition>
+    </bcl:section>
+    <bcl:section id="d0e164">
+      <bcl:marginalnote>Requirements in conducting a risk analysis</bcl:marginalnote>
+      <bcl:num>2</bcl:num>
+      <bcl:text>For the purposes of conducting a risk analysis under section 20 (1) (b) <in:desc>[risk-based compliance monitoring system]</in:desc> of the Act, a monitoring entity must do the following:</bcl:text>
+      <bcl:paragraph id="d0e178">
+        <bcl:num>a</bcl:num>
+        <bcl:text>identify the major occupancy of the public building;</bcl:text>
+      </bcl:paragraph>
+      <bcl:paragraph id="d0e187">
+        <bcl:num>b</bcl:num>
+        <bcl:text>consider the general risk for that major occupancy;</bcl:text>
+      </bcl:paragraph>
+      <bcl:paragraph id="d0e196">
+        <bcl:num>c</bcl:num>
+        <bcl:text>consider all elements of any applicable specific risk;</bcl:text>
+      </bcl:paragraph>
+      <bcl:paragraph id="d0e205">
+        <bcl:num>d</bcl:num>
+        <bcl:text>analyze the impact of all applicable risks to determine</bcl:text>
+        <bcl:subparagraph id="d0e213">
+          <bcl:num>i</bcl:num>
+          <bcl:text>the likelihood that a fire may occur, and</bcl:text>
+        </bcl:subparagraph>
+        <bcl:subparagraph id="d0e222">
+          <bcl:num>ii</bcl:num>
+          <bcl:text>the consequences if a fire does occur;</bcl:text>
+        </bcl:subparagraph>
+      </bcl:paragraph>
+      <bcl:paragraph id="d0e232">
+        <bcl:num>e</bcl:num>
+        <bcl:text>determine the risk-based compliance monitoring approach for the public building.</bcl:text>
+      </bcl:paragraph>
+    </bcl:section>
+    <bcl:section id="d0e242">
+      <bcl:marginalnote>General risk for major occupancy classifications</bcl:marginalnote>
+      <bcl:num>3</bcl:num>
+      <bcl:text>For the purposes of conducting a risk analysis under section 20 (1) (b) <in:desc>[risk-based compliance monitoring system]</in:desc> of the Act, the general risk for each major occupancy classification set out in column 1 of the table is the general risk set out opposite it in column 3, as follows:</bcl:text>
+      <oasis:table style="2" id="d0e255">
+        <oasis:tgroup cols="3">
+          <oasis:tbody>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>Column 1<in:br/><in:strong>Major occupancy<in:br/> classification</in:strong></oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="center" valign="top" width="525">
+                <oasis:line>Column 2<in:br/><in:strong>Description</in:strong></oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Column 3<in:br/><in:strong>General risk</in:strong></oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>A1</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Assembly occupancies intended for the production and viewing of the performing arts</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Low</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>A2-I</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Assembly occupancies not elsewhere classified in Group A, and including art galleries, libraries, court rooms, gymnasiums, passenger trains, recreation or sports complexes, restaurants and community halls</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Low</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>A2-II</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Places of worship, day care facilities and schools</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Medium</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>A2-III</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Assembly occupancies with a liquor primary licence</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>High</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>A3</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Assembly occupancies of the arena type</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Low</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>A4</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Assembly occupancies in which the occupants are gathered in the open air</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Low</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>B1</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Detention occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Medium</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>B2</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Treatment occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Medium</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>B3</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Care occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Medium</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>C</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Residential occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>High</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>D</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Business and personal services occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Low</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>E</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Mercantile occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Low</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>F1</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>High-hazard industrial occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>High</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>F2</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Medium-hazard industrial occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Medium</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+            <oasis:trow>
+              <oasis:entry colname="c1" align="center" valign="top">
+                <oasis:line>F3</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c2" align="left" valign="top">
+                <oasis:line>Low-hazard industrial occupancies</oasis:line>
+              </oasis:entry>
+              <oasis:entry colname="c3" align="center" valign="top">
+                <oasis:line>Low</oasis:line>
+              </oasis:entry>
+            </oasis:trow>
+          </oasis:tbody>
+        </oasis:tgroup>
+      </oasis:table>
+    </bcl:section>
+    <reg:provisionsnote>[Provisions relevant to the enactment of this regulation: <bcl:link resource="leg" xlink:href="/legislation/16019" xlink:type="locator"><in:doc>Fire Safety Act</in:doc></bcl:link>, S.B.C. 2016, c. 19, s. 48 (2).]</reg:provisionsnote>
+  </reg:content>
+</reg:regulation>
