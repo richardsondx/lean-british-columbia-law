@@ -1,7 +1,5 @@
 # Building Act Administrative Regulation
 
-Claim: [#2062](https://github.com/richardsondx/lean-canadian-law/issues/2062)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/133_2016/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `cbeb0947db5355efaba4bcc9cef1adc7790abdc687d769da660137a0df792fc8`.
