@@ -1,7 +1,5 @@
 # Land Use Objectives Regulation
 
-Claim: [#2066](https://github.com/richardsondx/lean-canadian-law/issues/2066)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/357_2005/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `c65e80b7ed7e038a829f647920c68761be22df10eae9c59c44bde7e48b6fd058`.
