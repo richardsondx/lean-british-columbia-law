@@ -1,7 +1,5 @@
 # Environment and Land Use Act
 
-Claim: [#2057](https://github.com/richardsondx/lean-canadian-law/issues/2057)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96117_01/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `54e83ceb4d43815351c614e6e5430ddfcd02de99db974d5145a50dd96ed4ff51`.
