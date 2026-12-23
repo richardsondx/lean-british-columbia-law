@@ -1,7 +1,5 @@
 # Government Buildings Act
 
-Claim: [#2058](https://github.com/richardsondx/lean-canadian-law/issues/2058)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96311_01/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `8ed889ad009e7efbea0a80648b1dcde83c24a6b3d027689e85d1bedc213b24e0`.
