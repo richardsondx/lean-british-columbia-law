@@ -1,7 +1,5 @@
 # Accessible British Columbia Regulation
 
-Claim: [#2060](https://github.com/richardsondx/lean-canadian-law/issues/2060)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/105_2022/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `57621b2da831e1fcde1acaefe8a06009ca7f7234af226d8093b80789e2db8fde`.
