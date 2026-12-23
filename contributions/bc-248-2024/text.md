@@ -1,7 +1,5 @@
 # Fire Safety Regulation
 
-Claim: [#2063](https://github.com/richardsondx/lean-canadian-law/issues/2063)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/248_2024/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `23d5d8cb4ca038fda8512809d18a0d31acc16b8a2145dc0cb2fcd0724a422d41`.
