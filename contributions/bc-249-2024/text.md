@@ -1,7 +1,5 @@
 # Fire Safety (Risk Analysis for  Compliance Monitoring) Regulation
 
-Claim: [#2064](https://github.com/richardsondx/lean-canadian-law/issues/2064)
-
 Source: [BC Laws CiviX XML](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/249_2024/xml).
 English consolidation retrieved December 23, 2026.
 Source SHA-256: `80198462eb93cdd3c3718499ddfb69df1adbfef818826fbb4ff2e55ad03afa18`.
