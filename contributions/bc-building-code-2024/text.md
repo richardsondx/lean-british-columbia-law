@@ -1,0 +1,11 @@
+# British Columbia Building Code 2024 · Text
+
+**Primary sources** [Building Act, ss. 2–5](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15002) · [BCBC 2024 official edition](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/construction-industry/building-codes-and-standards/revisions-and-mo/bcbc_2024.pdf) · [Bulletin B24-10-R2, application of BCBC 2024](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/construction-industry/building-codes-and-standards/bulletins/2024-code/b24-10-r2_application_of_the_2024_bc_building_code_final.pdf)
+
+Building Act s. 2 excludes the City of Vancouver from the Act and excludes mine buildings other than specified residential facilities. The provincial BCBC is made under s. 3 and has the effect described by s. 4. Vancouver adopts its own building bylaw under the Vancouver Charter. Do not apply the provincial BCBC as Vancouver’s governing building code solely because the site is geographically in British Columbia.
+
+The 2024 BCBC adopts the National Building Code of Canada 2020, as of March 28, 2022, with provincial modifications in the regulation schedule; it took general effect on March 8, 2024. For the identified seismic and adaptable provisions, transition rules retain 2018 BCBC requirements for qualifying permit applications before March 10, 2025; the provincial bulletin describes qualifying in-stream paths and conditions that can extend application of the earlier requirements. A calendar date alone does not establish eligibility for an extension.
+
+For Vancouver, City Council adopted VBBL 14343 on May 20, 2025. It generally took effect September 15, 2025. VBBL seismic design requirements need not apply to permits submitted before September 15, 2026; a qualifying in-stream project may receive further consideration by the Chief Building Official through March 8, 2027. The City’s current page identifies Division C, Section 3.3 for in-stream project details.
+
+**Registered scope note.** This block records adoption, territorial route, and edition transitions. It does not reproduce or certify every technical requirement or every amendment in NBC 2020 Parts 3 and 9, BCBC 2024, or VBBL 2025. Those technical comparisons require their own pinned clause inventory and source-by-source coverage evidence.
