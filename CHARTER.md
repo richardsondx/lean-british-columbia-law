@@ -8,14 +8,18 @@ Ontario first and Alberta second: build the British Columbia
 repo to the same definition of complete as the federal repo
 (lean-canadian-law), the Ontario repo (lean-ontario-law), and
 the Alberta repo (lean-alberta-law), from British Columbia's
-official source only, and push it as a public repo. No rules
-layer. Nothing posted to X or anywhere else.
+official source only, and push it as a public repo. On Dec 30,
+2026, the project owner expanded this run to include the typed
+Rules, Logic and Meaning layers for the 12 existing registered
+BC source blocks. The expansion does not add source blocks or
+extend the source beyond BC Laws. No outreach or promotion is
+authorized by this charter.
 
 ## Scope
 
-The structure layer and the reference-proof layer, for British
-Columbia law as published by the King's Printer for British
-Columbia on BC Laws:
+The structure layer, reference-proof layer and the owner-directed
+Rules, Logic and Meaning layers for British Columbia law as
+published by the King's Printer for British Columbia on BC Laws:
 
 - every statute and regulation in the BC Laws public
   collection (the CiviX `statreg` index: the Acts in the A to Z
@@ -30,13 +34,22 @@ Columbia on BC Laws:
   patterns, with the extraction precision measured on a
   hand-judged sample
 - an executable check for duplicate designations
+- for each registered block with accepted Text, typed rule
+  contributions that cite only operative provisions in the
+  accepted source scope, Logic proofs equivalent to those rules,
+  and Meaning reports tied to the identified official version
 - a generated results folder, a full build record, branding,
   README
 
-Out of scope: the typed rules layer; the CiviX `psl` index
-(private, special and local statutes, a separate collection
-from the public consolidated statutes and regulations); the
-other provinces and territories (each is its own Steward run).
+Out of scope: the CiviX `psl` index (private, special and local
+statutes, a separate collection from the public consolidated
+statutes and regulations); the other provinces and territories
+(each is its own Steward run).
+
+The layer expansion is owner-attested at exact PR heads through
+the central claim and regional-approval process. For this
+owner-directed run, a separate local reviewer is waived; all
+source, applicability, equivalence, and CI gates remain in force.
 
 ## Verification standard (adopted Dec 8, 2026)
 
