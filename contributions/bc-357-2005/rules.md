@@ -1,0 +1,14 @@
+# Land Use Objectives Regulation · Rules
+
+## Order-making procedure and conditions
+
+1. For a proposed section 93.4 order establishing or significantly amending a land-use objective, the minister may consider endorsed land-use-plan information or other relevant forest/range resource-management information. Before making the order, the minister must be satisfied the objective supplies otherwise-unprovided management and use and an appropriate social/economic/environmental balance, and its importance outweighs adverse effects on timber-harvesting or forage-use opportunities within or adjacent to the area. The minister must consider written comments received under s. 3 or 4 (s. 2).
+2. Except for the urgent-order category described in s. 3(1), before making a proposed order the minister must publish notice in a circulating newspaper (or nearest area if none) and the Gazette. Notice must include the listed description, availability, effective date, comment period, and destination. The default comment period is 60 days beginning on the later publication date; the minister may set a different period before publication only on the stated adequacy/resource-protection grounds (s. 3(2)-(3)).
+3. A plan holder receives the specific consultation route in s. 3(4) only when both conditions hold: the proposal would materially adversely affect the holder in a specified plan matter, and the holder gives timely written notice requesting consultation and stating that impact.
+4. For an urgent order, affected agreement holders must have an opportunity to review and submit written comments before it is made (s. 4).
+5. Before making an order, the minister must determine whether it conflicts with Forest and Range Practices Act objectives. If conflict exists, the minister may amend to avoid it or proceed as proposed while specifying the conflict's nature and extent (s. 5).
+6. A section 93.4 order must be written and state the objective/amendment, geographic area with map, any different effective date, any non-default period under the referenced Act, and whether the identified provision is disapplied. It must be filed at the regional office by the date of notice (s. 6).
+7. After making an order that establishes or significantly amends an objective, the minister must post and Gazette-publish notice with the particulars in s. 7. The order takes effect on the later of Gazette publication and its specified date (ss. 7–8(1)).
+8. On taking effect, the order does not affect the listed pre-existing permits, licence, areas, or specified annual schedules (s. 8(2)); determine whether an instrument falls within those exact categories before applying that preservation clause.
+
+**Source:** [Land Use Objectives Regulation](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/357_2005/xml), English consolidation retrieved 2026-12-23; accepted Text SHA-256 `c65e80b7ed7e038a829f647920c68761be22df10eae9c59c44bde7e48b6fd058`.
