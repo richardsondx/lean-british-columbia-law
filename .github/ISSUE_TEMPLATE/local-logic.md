@@ -7,8 +7,12 @@ Block and layer — bc-96103 / Logic
 
 Source version, context, hash and prerequisite commit
 
-Drafter and independent reader
+Rule-to-Logic equivalence argument and proof results
+
+Owner-attested exact PR head
+
+Central claim issue URL and accepted Rules receipt
 
 Distinguish XML tags from inferred references. Record Vancouver adoption separately.
 
-Test results, exceptions, disagreements and review decision
+Counterexamples considered and unresolved source gaps

@@ -7,8 +7,12 @@ Block and layer — bc-96103 / Meaning
 
 Source version, context, hash and prerequisite commit
 
-Drafter and independent reader
+Official-version reading and divergence report
+
+Owner-attested exact PR head
+
+Central claim issue URL and accepted Logic receipt
 
 Distinguish XML tags from inferred references. Record Vancouver adoption separately.
 
-Test results, exceptions, disagreements and review decision
+Interpretive limits and unresolved source gaps
